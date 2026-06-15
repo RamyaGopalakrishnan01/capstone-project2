@@ -1,0 +1,39 @@
+.background{
+    background-color: antiquewhite;
+    height:800px;
+    width:100%;
+
+}
+.photo{
+    position: relative;
+    top:20px;
+    left:550px;
+}
+.fw-normal{
+    text-align: left;
+
+}
+.col{
+    position:relative;
+    top:60px;
+    left:70px;
+    width:450px;
+    height:100px;
+}
+.text{
+    text-align: center;
+    text-transform: capitalize;
+}
+.second{
+    position:relative;
+    left:600px;
+    top:-50px;
+}
+.contact{
+    position: relative;
+    top:300px;
+}
+.footer{
+    position: relative;
+    top:300px;
+}
